@@ -4,6 +4,8 @@ A small, dependency-free JS module that loads any [Socrata Open Data](https://de
 portal (SODA 2.1 or SODA3 / SoQL) - `data.sf.gov`, `data.cityofchicago.org`, any city on the platform -
 as a live GeoJSON source for [MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/).
 
+View the demo at https://burritojustice.github.io/maplibre/socrata-connector
+
 ## Usage
 
 ```html
